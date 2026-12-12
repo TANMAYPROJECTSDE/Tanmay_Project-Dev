@@ -1,0 +1,14 @@
+cd d/../    ----personal directory
+git clone 
+
+
+git push
+
+git pull
+
+git init
+
+git remote add origin
+
+git remote -v
+
