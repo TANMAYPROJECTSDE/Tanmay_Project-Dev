@@ -2,13 +2,13 @@ USE [master];
 GO
 
 CREATE LOGIN [federation_user] 
-WITH PASSWORD = N'Bundelkhand@2017', 
+WITH PASSWORD = N'', 
      CHECK_EXPIRATION = OFF, 
      CHECK_POLICY = OFF;
 GO
 
 -- 2. Map the login to a database user and grant SELECT permissions
-USE [Tanmay_Project];
+USE [project];
 GO
 
 CREATE USER [federation_user] FOR LOGIN [federation_user];
